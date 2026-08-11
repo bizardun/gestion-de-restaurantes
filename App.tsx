@@ -1,5 +1,6 @@
 
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { DataProvider } from './context/DataContext';
 import { ConfigProvider, useConfig } from './context/ConfigContext';
 import ClienteApp from './components/cliente/ClienteApp';
@@ -93,6 +94,7 @@ export default function App() {
     return (
         <ConfigProvider>
             <MainLayout />
+            <SpeedInsights />
         </ConfigProvider>
     );
 }
